@@ -1,0 +1,32 @@
+/* The default Create React App styles (.App, .App-logo, .App-header, .App-link)
+   aren't used by this app, so they're replaced with styles for the planner. */
+
+body {
+  background-color: #f4f6f8;
+}
+
+.card {
+  border: 0;
+  border-radius: 12px;
+}
+
+.form-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.list-group-item {
+  border-color: #e3e7ea;
+}
+
+.badge {
+  font-size: 0.8rem;
+}
+
+.btn:focus-visible,
+.form-control:focus-visible,
+.form-select:focus-visible {
+  outline: 3px solid #f2c94c;
+  outline-offset: 2px;
+}
